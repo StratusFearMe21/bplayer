@@ -1,0 +1,3 @@
+[workspace]
+members = ["player", "scanner"]
+resolver = "3"
